@@ -1,0 +1,7 @@
+{
+  "name": "AIShow: AI Automotive Business Sandbox",
+  "description": "An immersive car dealership management simulation teaching students the business essence of AI through lead cleaning, customer profiling, AI quality inspection, and digital human creation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
